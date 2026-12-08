@@ -1,6 +1,4 @@
-﻿using Coralite.Content.Items.FlyingShields.Accessories;
-using System.Collections.Generic;
-using Terraria;
+﻿using System.Collections.Generic;
 using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
@@ -55,7 +53,6 @@ namespace CoraliteExtension.Content.Items.FlyingShield
             {
                 default:
                     break;
-                case ItemID.EoCShield:
                 case ItemID.CobaltShield:
                     {
                         TooltipLine line = new TooltipLine(Mod, "TransformTips", FlyingShieldExchange.Value);
